@@ -46,3 +46,7 @@ There are 24 checks for prices, discounts, weight conversions, age and date limi
 The app uses a fixed demo login and fictional sample details. It keeps data in memory unless an invoice is saved or printed. No booking or payment service is connected.
 
 Currency selection changes the symbol only. Package weight is entered manually. Additional shipping fees use the extra-charge field; insurance selection is recorded on the invoice. The demonstration VAT rate is 20%. See [calculation notes](docs/calculations.md) for the tariff and validation rules.
+
+## Licence
+
+[MIT](LICENSE).
