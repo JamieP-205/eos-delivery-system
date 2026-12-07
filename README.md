@@ -4,6 +4,8 @@
 
 A C# Windows Forms app for delivery quotes and invoices, based on my EOS coursework at SRC Newry. Enter the customer and package details, calculate the price, then save or print the invoice.
 
+The original coursework was for a programming unit at SRC Newry in 2023/24. This version of the app was uploaded here in November 2026, so the commit history starts then.
+
 ![EOS application](docs/application.png)
 
 ## Try it
@@ -39,7 +41,7 @@ Start-Process .\bin\Release\net10.0-windows\EosDelivery.exe -ArgumentList '--ver
 Get-Content .\docs\verification.json
 ```
 
-There are 24 checks for prices, discounts, weight conversions, age and date limits, login lockout, form layout, clear/restore and updating invoices after an edit. See the [results](docs/verification.json), [Windows UI checks](docs/ui-checks.md) and [example invoice](docs/example-invoice.txt). GitHub Actions runs the checks on pushes and pull requests.
+There are 26 checks for prices, discounts, weight conversions, age and date limits, login lockout, form layout, clear/restore and updating invoices after an edit. See the [results](docs/verification.json), [Windows UI checks](docs/ui-checks.md) and [example invoice](docs/example-invoice.txt). GitHub Actions runs the checks on pushes and pull requests.
 
 ## Demo behaviour
 
