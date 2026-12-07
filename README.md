@@ -2,6 +2,8 @@
 
 [Portfolio case study](https://jamieparr.dev/projects/eos-delivery-system/)
 
+[![Verify EOS](https://github.com/JamieP-205/eos-delivery-system/actions/workflows/verify.yml/badge.svg)](https://github.com/JamieP-205/eos-delivery-system/actions/workflows/verify.yml) [![Browser version](https://github.com/JamieP-205/eos-delivery-system/actions/workflows/browser.yml/badge.svg)](https://github.com/JamieP-205/eos-delivery-system/actions/workflows/browser.yml)
+
 A C# Windows Forms app for delivery quotes and invoices, based on my EOS coursework at SRC Newry. Enter the customer and package details, calculate the price, then save or print the invoice.
 
 The original coursework was for a programming unit at SRC Newry in 2023/24. This version of the app was uploaded here in November 2026, so the commit history starts then.
