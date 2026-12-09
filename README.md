@@ -6,7 +6,7 @@
 
 A C# Windows Forms app for delivery quotes and invoices, based on my EOS coursework at SRC Newry. Enter the customer and package details, calculate the price, then save or print the invoice.
 
-The original coursework was for a programming unit at SRC Newry in 2023/24. This version of the app was uploaded here in November 2026, so the commit history starts then.
+The original coursework was for a programming unit at SRC Newry in 2023/24. The public Windows and browser demos are later reconstructions based on that coursework. This version of the app was uploaded here in November 2026, so the commit history starts then.
 
 ![EOS application](docs/application.png)
 
